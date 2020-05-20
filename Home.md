@@ -1,3 +1,3 @@
 Welcome to the thaifoodbank wiki!
 
-Here will be documentations about Thai Food Bank APIs.
+The documentation about Thai Food Bank APIs will be kept here: [Postman Docs](https://documenter.getpostman.com/view/4788577/Szt789cH?version=latest)
